@@ -1,0 +1,48 @@
+[
+ {
+  "install": "build/allapps.cpk"
+ },
+ {
+  "expect_pkg": {
+   "name": "All Apps",
+   "entries": 1,
+   "kind": "app"
+  }
+ },
+ {
+  "run": "All Apps",
+  "entry": 0,
+  "seconds": 2
+ },
+ {
+  "expect_log": "all apps"
+ },
+ {
+  "screenshot": "build/shots/grid.png"
+ },
+ {
+  "press": "HASH"
+ },
+ {
+  "wait": 0.3
+ },
+ {
+  "screenshot": "build/shots/ask.png"
+ },
+ {
+  "press": "EXIT"
+ },
+ {
+  "wait": 0.3
+ },
+ {
+  "press": "EXIT"
+ },
+ {
+  "wait": 1
+ },
+ {
+  "tool": "emulator_status",
+  "expect": "\"fault\": \"\""
+ }
+]

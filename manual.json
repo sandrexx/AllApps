@@ -1,0 +1,75 @@
+{
+ "summary": "All Apps shows every installed app as a small tile on one screen; OK opens the one you picked, and one key can open All Apps itself.",
+ "requires": [
+  "CEC Dock 3 or later",
+  "permission 'radio': only to set the PF1 key, and only when you press # twice"
+ ],
+ "screens": [
+  {
+   "name": "GRID",
+   "what": "20 apps on a page, 4 x 5, in alphabetical order; the full name of the picked app is at the top"
+  }
+ ],
+ "keys": [
+  {
+   "key": "UP / DOWN / LEFT / RIGHT, encoder",
+   "action": "pick an app"
+  },
+  {
+   "key": "OK (MENU)",
+   "action": "open it"
+  },
+  {
+   "key": "#",
+   "action": "shows what PF1 does now; # again within 6 seconds: PF1 opens All Apps from the main screen"
+  },
+  {
+   "key": "*",
+   "action": "next page (more than 20 apps)"
+  },
+  {
+   "key": "EXIT or PF2",
+   "action": "leave"
+  }
+ ],
+ "how_to": [
+  {
+   "task": "open All Apps at once with PF1",
+   "steps": [
+    "open All Apps from the menu",
+    "press #: the bottom line shows what PF1 does now",
+    "press # again: Done",
+    "from now on PF1 on the main screen opens All Apps"
+   ]
+  },
+  {
+   "task": "give PF1 its old job back",
+   "steps": [
+    "open Setup > Keys > PF1",
+    "choose Default or the function you want"
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "PF1 does not open it any more after an update",
+   "a": "Updating the app can clear the key. Press # twice in All Apps again."
+  },
+  {
+   "q": "I leave an app and the main screen comes, not the grid",
+   "a": "That is how the radio ends an app: it goes back to where All Apps was opened, the main screen or the Apps list. Press PF1 on the main screen to see the grid again: the app you used last is already picked."
+  },
+  {
+   "q": "An app is missing",
+   "a": "Skins are not listed: they are not opened like apps. If an app is hidden in the radio's own Apps list, show it there."
+  },
+  {
+   "q": "The first start takes a few seconds",
+   "a": "All Apps makes its list once and keeps it. It makes a new one when you install, update or remove an app; after that it opens in less than a second."
+  }
+ ],
+ "limits": [
+  "up to 80 apps",
+  "it never transmits and it changes no app and no channel"
+ ]
+}

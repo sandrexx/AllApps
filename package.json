@@ -1,0 +1,35 @@
+{
+ "name": "All Apps",
+ "version": "1.0",
+ "author": "IZ8UYT Sandro",
+ "desc": "Every installed app on one screen",
+ "kind": "app",
+ "categories": [
+  "utility",
+  "system"
+ ],
+ "description": "All Apps shows every installed app as a small tile with its name, 20 on one screen, in alphabetical order. Pick one with the arrows or the knob and press OK to open it. OPEN IT AT ONCE WITH ONE KEY: press # twice inside All Apps and PF1 opens it from the main screen (it replaces what PF1 did, usually Band Up; change it back in Setup > Keys > PF1). New apps appear by themselves, more than 20 make a second page (*), and it remembers the app you opened last. It never transmits and changes no app and no channel.",
+ "icon": "icon.png",
+ "icon_style": "color",
+ "icon_fg": "#FFE14A",
+ "icon_bg": "#0C1C46",
+ "components": [
+  {
+   "kind": "app",
+   "bin": "build/main.bin"
+  }
+ ],
+ "entries": [
+  {
+   "name": "All Apps",
+   "comp": 0,
+   "id": 0,
+   "menu": true,
+   "size": "standard"
+  }
+ ],
+ "data_kb": 4,
+ "perms": [
+  "radio"
+ ]
+}
